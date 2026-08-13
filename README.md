@@ -4,7 +4,7 @@ StudyGenius AI is a web application designed to help students learn more efficie
 
 ---
 
-## 🚀 Features
+##  Features
 
 * **Dashboard**: Track study progress, quiz scores, and recent activities.
 * **Upload Notes**: Upload PDFs and documents to automatically generate study materials.
@@ -15,7 +15,7 @@ StudyGenius AI is a web application designed to help students learn more efficie
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 * **Framework**: Next.js 16 (React 19)
 * **Language**: TypeScript
@@ -26,7 +26,7 @@ StudyGenius AI is a web application designed to help students learn more efficie
 
 ---
 
-## 💻 How to Run Locally
+##  How to Run Locally
 
 ### 1. Prerequisites
 Make sure you have [Node.js](https://nodejs.org/) installed on your machine.
@@ -53,7 +53,7 @@ http://localhost:3000
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 
 ```text
 studygenius-ai/
